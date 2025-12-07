@@ -1,0 +1,15 @@
+# Madison Music Archiver - Required Dependencies
+# Pinned versions for production stability
+
+# Python Telegram Bot - Modern async API
+python-telegram-bot==22.5
+
+# YouTube Downloader with audio extraction (latest version)
+yt-dlp==2025.10.22
+
+# Additional dependencies for yt-dlp
+# Note: You may need to install FFmpeg separately on your system
+# Ubuntu/Debian: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg
+# Windows: Download from https://ffmpeg.org/
+
