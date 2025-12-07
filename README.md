@@ -23,7 +23,7 @@ A production-ready Telegram bot that downloads YouTube audio and archives it to 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/madison-music-archiver.git
+   git clone https://github.com/rootrager/Music-Downloader
    cd madison-music-archiver
    ```
 
